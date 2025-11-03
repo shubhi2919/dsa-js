@@ -1,0 +1,23 @@
+//https://leetcode.com/problems/binary-search/description/
+
+var search = function(nums, target) {
+    let left = 0;
+    let right = nums.length-1;
+    //if right becomes less than left stop loop
+    while(right>=left){
+        //isko baar baar change krna hai toh loop ke ander
+        let mid = Math.floor((left+right)/2);
+        if(target === nums[mid]){
+            return mid;
+        }
+        else if(target<nums[mid]){
+            right = mid-1;
+        }
+        else{
+            left = mid + 1;
+        }
+    
+    }
+    return -1;
+    
+};

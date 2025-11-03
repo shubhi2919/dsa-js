@@ -1,0 +1,11 @@
+Q2. Sort list without using builtin sort
+Ans. Implement custom sorting algorithm for a list of strings
+Create a custom sorting function that compares strings based on their ASCII values
+
+Use a sorting algorithm like bubble sort, selection sort, or insertion sort to rearrange the list
+
+Iterate through the list and compare adjacent elements to determine their order
+
+Answered by AI
+Add your answer
+Q3. Flatten dictionary
